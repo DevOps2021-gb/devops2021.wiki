@@ -1,3 +1,5 @@
+[Link to graph generator](https://bit.ly/2OEqXwi)
+
 digraph minitwitDependencyGraph {
 
   /// umiddelbart done
@@ -57,5 +59,3 @@ digraph minitwitDependencyGraph {
   "Queries.java" -> "org.apache.ibatis.jdbc.ScriptRunner";
   
 }
-
-[Link to graph generator](https://bit.ly/2OEqXwi)
