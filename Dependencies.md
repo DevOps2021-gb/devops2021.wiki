@@ -57,3 +57,5 @@ digraph minitwitDependencyGraph {
   "Queries.java" -> "org.apache.ibatis.jdbc.ScriptRunner";
   
 }
+
+[Link to graph generator](https://bit.ly/2OEqXwi)
