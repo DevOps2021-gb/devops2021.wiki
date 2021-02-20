@@ -1,7 +1,6 @@
-[Link to Graphviz](https://dreampuf.github.io/GraphvizOnline)
+https://dreampuf.github.io/GraphvizOnline
 
 digraph G {
-  //
   "minitwit.java" -> "Queries.java";
   "minitwit.java" -> "Hashing.java";
   "minitwit.java" -> "Failure.java";
@@ -42,14 +41,4 @@ digraph G {
   
   //DB
   "DB.java" -> "com.dieselpoint.norm.Database";
-  
-  
-  //?? "Queries.java" -> "org.apache.ibatis.jdbc.ScriptRunner";
-  
-  "Queries.java" -> "java.io.FileReader";
-  "Queries.java" -> "java.nio.charset.StandardCharsets";
-  "Queries.java" -> "java.sql.*";
-  "Queries.java" -> "java.text.SimpleDateFormat";
-  "Queries.java" -> "java.util.*";
-  
 }
