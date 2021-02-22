@@ -3,4 +3,5 @@ Welcome to the devops2021 wiki!
 * Choices
    * [Language](https://github.com/JesperFalkenberg/devops2021/wiki/Choice-of-language)
    * [ORM-Norm](https://github.com/JesperFalkenberg/devops2021/wiki/Choice-of-ORM---Norm)
+* CI/CD
    * [virtualization techniques and deployment targets](https://github.com/JesperFalkenberg/devops2021/wiki/Choice-of-virtualization-techniques-and-deployment-targets)
