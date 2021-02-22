@@ -8,4 +8,3 @@ Why?
 * Similar to flask (no members have worked with Flask, Spark is easy to get running)
 * Reasonable learning curve
 * Straight forward enough for small projects
-* We know from experience that Java works well with SqLite
