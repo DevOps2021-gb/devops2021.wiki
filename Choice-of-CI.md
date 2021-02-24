@@ -1,0 +1,1 @@
+We have chosen to use Travis as this is the only system we already know and have some experience with. Furthermore, all members of the group already has it installed.
