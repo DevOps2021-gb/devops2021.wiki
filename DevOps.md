@@ -7,7 +7,7 @@ Continually identify and elevate our constraints:
 * Environment creation: aim to have 1 environment available always  
 * Code deployment: work in progress to automated  
 * Test setup and run: plan to automate after code deployment is completed  
-Eliminate waste in value stream: Impossible: no contact to customer, can't decide value  
+* Eliminate waste in value stream: Impossible: no contact to customer, can't decide value  
 
 
 ### Feedback / second way
@@ -19,7 +19,7 @@ Enable optimizing for downstream work centers: ERROR our customer isn't external
 
 
 ### Continual Learning and Experimentation / third way
-high-trust culture: okay to fail on branches, okay to fix on develop if than doing hotfix, all accept responsibility if fail on master  
+High-trust culture: okay to fail on branches, okay to fix on develop - if then doing hotfix, all accept responsibility if fail on master  
 Enabling organizational learning and a safety culture: aim for generative culture  
 Transform local discoveries into global improvements: Share during daily stand-up and pair programming  
 Inject resilience patterns into our daily work: Pair programming, CI/CD,...
