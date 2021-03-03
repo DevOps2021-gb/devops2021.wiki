@@ -13,3 +13,7 @@
 1. Logs number of users by taking size of number of users  
 2. Logs average number of followers by taking size of number of followers and saying count(followers)/count(users)
 3. Logs CPU load by using OperatingSystemMXBean to get system information. CPU load is then average system load / number of processors 
+
+#Visualization
+From log to graph/number  
+Todo  
