@@ -14,6 +14,9 @@
 2. Logs average number of followers by taking size of number of followers and saying count(followers)/count(users)
 3. Logs CPU load by using OperatingSystemMXBean to get system information. CPU load is then average system load / number of processors 
 
-#Visualization
-From log to graph/number  
-Todo  
+## Visualization
+* Uses python in the jupyter notebook file Logs/visualiser.ipynb
+* Standard python functions to open files and seperate data from dates
+* Uses pyplot to plot the files
+* added a vertical line to plot when one file/day ends and another begin
+
