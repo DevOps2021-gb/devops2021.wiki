@@ -9,3 +9,6 @@ Welcome to the devops2021 wiki!
 
 [DevOps practices](https://github.com/DevOps2021-gb/devops2021/wiki/DevOps)  
 [Measurements](https://github.com/DevOps2021-gb/devops2021/wiki/Measurements)  
+
+Issues encountered
+* [08/03/2021 - Switching Database from deployed to pipeline](https://github.com/DevOps2021-gb/devops2021/wiki/Switching-Database-from-deployed-to-pipeline--.08.03.2021)
