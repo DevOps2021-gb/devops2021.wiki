@@ -7,8 +7,8 @@
   * Didn't have keys from vagrant deploy --> failed
 * Reset root user through digital ocean --> access to web terminal
 * Web terminal --> add ssh public key to authorized users
-* use mysqldump to get database
-* Alter database to fit latest model
+* SSH into webserver & used mysqldump to get database dump
+* Alter database dump to fit latest model
 * Tranfer altered database to remote database server
 ## Final actions taken:
 * redeploy and change floating ip to point to new server
