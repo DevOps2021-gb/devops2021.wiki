@@ -3,6 +3,8 @@
 * Happens on every push/pull request
 * This build has to pass for a pull request to be merged
 * Utilizes caching for maven dependencies - run time usually under a minute
+* Included tests make use of remote database
+    * database credentials are provided using Github Secrets
 ## Continuous Deployment
 * Happens on every push to main
     * Only pull request are allowed for main
