@@ -17,3 +17,11 @@
 * Use minitwit container uses a remote database
     * Database secrets are provided using Github Secrets
 * We transfer docker-compose and prometheus config file from the repository to the remote server using wget
+
+### Secrets
+* Database connection string
+* Test database connection string
+* Database username and password
+* DigitalOcean access token
+* DockerHub username and password
+* SSH host, username and private key
