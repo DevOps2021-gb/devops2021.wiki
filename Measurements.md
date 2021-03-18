@@ -1,4 +1,4 @@
-# Prometheus / COllecting data
+# Prometheus / Collecting data
 * Adding prometheus involved adding metrics endpoint, which prometheus calls at regular intervals to get information from the prometheus clients  
 * Promethus gets current value and transfer it to grafana
 
