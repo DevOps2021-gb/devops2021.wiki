@@ -4,8 +4,7 @@ Combines a few (pre-configured) static analysis tools (checkstyle, PMD, Findbugs
 [qulice documentation](https://www.qulice.com/)
 
 Reasons we removed qulice
-* Its claim that rules could be excluded was incorrect thus all the wrong, useless and unwanted rules had to be implemented, which would have made the coding style many times worse 
-
+* qulice is an aggregate of Checkstyle and PMD, but configured in such a way that rules cannot be modified or excluded. Entire files or sections of code must be explicitly excluded from checks, rather than enabling us to exclude specific rules.
 
 ## PMD
 todo
