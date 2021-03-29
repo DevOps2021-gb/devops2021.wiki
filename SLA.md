@@ -1,15 +1,14 @@
 # Minitwit Service Level Agreement (SLA)
 
 ## Table of contents
-[1. Agreement Overview](#1.-Agreement-Overview)
-[2. Goals and Objectives](#2.-Goals-and-Objectives)
-[3. Stakeholders](#3.-Stakeholders)
-[4. Service Agreement](#4.-Service-Agreement)
-[5. Service Management](#5.-Service-Management)
-[6. SLA exclusions](#6.-SLA-exclusions)
-[7. References](#7.-References)
+1. [Agreement Overview](#1.-Agreement-Overview)
+2. [Goals and Objectives](#2.-Goals-and-Objectives)
+3. [Stakeholders](#3.-Stakeholders)
+4. [Service Agreement](#4.-Service-Agreement)
+5. [Service Management](#5.-Service-Management)
+6. [SLA exclusions](#6.-SLA-exclusions)
+7. [References](#7.-References)
 
-## hej
 ## 1. Agreement Overview
 This Agreement, effective as of 29/03 2021, represents a Service Level Agreement ("SLA" or "Agreement") between Group b and users of the Minitwit services for the provisioning of IT services required to support and sustain the Minitwit application and API.
 
