@@ -19,3 +19,15 @@ The following Service Provider and User(s) will be used as the basis of the Agre
 IT Service Provider(s): Group b ("Provider")
 
 IT Service User(s): Users of the Minitwit services (application and API) ("User")
+
+## 4. Service Agreement
+todo
+
+## 5. Service Management
+todo
+
+## 6. References
+The following templates were consulted in the formulation of this SLA:
+* [https://www.slatemplate.com/](https://www.slatemplate.com/)
+* [https://www.bmc.com/blogs/sla-template-examples/](https://www.bmc.com/blogs/sla-template-examples/)
+* [https://tracktime24.com/Blog/free-sla-service-level-agreement-template](https://tracktime24.com/Blog/free-sla-service-level-agreement-template)
