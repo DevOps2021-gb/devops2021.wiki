@@ -1,7 +1,7 @@
 # Minitwit Service Level Agreement (SLA)
 
 ## 1. Agreement Overview
-This Agreement, effective as of 29/03 2021, represents a Service Level Agreement ("SLA" or "Agreement") between Group b ("Service Provider") and users of the Minitwit services ("Users") for the provisioning of IT services required to support and sustain the Minitwit application and API.
+This Agreement, effective as of 29/03 2021, represents a Service Level Agreement ("SLA" or "Agreement") between Group b and users of the Minitwit services for the provisioning of IT services required to support and sustain the Minitwit application and API.
 
 This Agreement remains valid until superseded by a revised agreement mutually endorsed by the stakeholders.
 
@@ -12,3 +12,10 @@ The **goal** of this Agreement is to obtain mutual agreement for IT service prov
 
 The **objectives** of this Agreement are to:
 * ???
+
+## 3. Stakeholders
+The following Service Provider and User(s) will be used as the basis of the Agreement and represent the primary stakeholders associated with this SLA:
+
+IT Service Provider(s): Group b ("Provider")
+
+IT Service User(s): Users of the Minitwit services (application and API) ("User")
