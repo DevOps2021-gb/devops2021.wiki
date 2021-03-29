@@ -40,7 +40,11 @@ Assumptions related to in-scope services and/or components include:
 * Changes to services will be communicated and documented to all stakeholders.
 
 ## 5. Service Management
-todo
+### 5.1 Service Availability
+Coverage parameters specific to the service(s) covered in this Agreement are as follows:
+* Uptime >= 98%
+* Mean response time <= ???
+* Mean time to recover/fix issues <= 24 hours
 
 ## 6. References
 The following templates were consulted in the formulation of this SLA:
