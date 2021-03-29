@@ -8,7 +8,6 @@
 5. [Service Management](#5.-Service-Management)
 6. [SLA exclusions](#6.-SLA-exclusions)
 7. [References](#7.-References)
-[Hej](#7hej)
 
 ## 1. Agreement Overview
 This Agreement, effective as of 29/03 2021, represents a Service Level Agreement ("SLA" or "Agreement") between Group b and users of the Minitwit services for the provisioning of IT services required to support and sustain the Minitwit application and API.
