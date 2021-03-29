@@ -21,7 +21,23 @@ IT Service Provider(s): Group b ("Provider")
 IT Service User(s): Users of the Minitwit services (application and API) ("User")
 
 ## 4. Service Agreement
-todo
+### 4.1 Service Scope
+The following Services are covered by this Agreement
+* Minitwit application
+* Minitwit API
+
+### 4.2 Customer Requirements
+Customer responsibilities and/or requirements in support of this Agreement include:
+* Adhering to the API
+* Correct use of the application
+
+### 4.3 Service Provider Requirements
+Service Provider responsibilities and/or requirements in support of this Agreement include:
+* Appropriate notification to User(s) for all scheduled maintenance and chances in services.
+
+### 4.4 Service Assumptions
+Assumptions related to in-scope services and/or components include:
+* Changes to services will be communicated and documented to all stakeholders.
 
 ## 5. Service Management
 todo
