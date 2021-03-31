@@ -9,7 +9,7 @@ Reasons we removed qulice
 ## SonarCloud
 Finds problems in code regarding bugs, security and "code smells" that increase code debt.
 
-[Documentation for SonarClous.](https://sonarcloud.io/documentation)
+[Documentation for SonarCloud.](https://sonarcloud.io/documentation)
 
 Reasons we integrated this tool:
 * Has support for java
