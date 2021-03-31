@@ -9,13 +9,13 @@ Reasons we removed qulice
 ## SonarCloud
 Finds problems in code regarding bugs, security and "code smells" that increase code debt.
 
-[Documentation](https://sonarcloud.io/documentation)
+[Documentation for SonarClous.](https://sonarcloud.io/documentation)
 
 Reasons we integrated this tool:
 * Has support for java
 * Easy to integrate with github actions
 * Easy to locate the problem in the source code, making it easy to find and fix it
-* Provides reasons for why something is a problem and have suggestions for good ways of fixing it, meaning that we do not just fix somtheing because it tells us to but also because we can see why it should be fixed.
+* Provides reasons for why something is a problem and have suggestions for good ways of fixing it, meaning that we do not just fix something because it tells us to but also because we can see why it should be fixed.
 
 ## PMD
 todo
