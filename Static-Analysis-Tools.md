@@ -18,7 +18,7 @@ Reasons we integrated this tool:
 * Provides reasons for why something is a problem and have suggestions for good ways of fixing it, meaning that we do not just fix something because it tells us to but also because we can see why it should be fixed.
 
 ## PMD
-Analysis source code for flaws such as empty catch blocks, unused variables, unnecessary object creation, excessive use of newlines etc.
+Analysis source code for flaws such as empty catch blocks, unused variables, unnecessary object creation, excessive use of newlines etc. It is possible to opt into more rulesets - and opt out of rules - but we are using the core java ruleset with no rules ignored and no additional packages opted into.
 
 ## forbidden-apis
 Detects and forbids invocations of specific method/class/field (like reading from a text stream without a charset).
