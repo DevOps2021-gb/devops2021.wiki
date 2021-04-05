@@ -21,6 +21,6 @@ Reasons we integrated this tool:
 Analysis source code for flaws such as empty catch blocks, unused variables, unnecessary object creation, excessive use of newlines etc. It is possible to opt into more rulesets - and opt out of rules - but we are using the core java ruleset with no rules ignored and no additional packages opted into.
 
 ## forbidden-apis
-Detects and forbids invocations of specific method/class/field (like reading from a text stream without a charset).
+Detects and forbids invocations of specific method/class/field (like reading from a text stream without a charset). Mostly checks for deprecated or unsafe methods, but also methods that have optional parameters that can influence the result if the default is used on different machine. In our case, we needed to specify locale on some string methods to ensure consistency.
 
 [forbidden-apis github](https://github.com/policeman-tools/forbidden-apis)
