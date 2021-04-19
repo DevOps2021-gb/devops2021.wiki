@@ -57,4 +57,6 @@ parameter 'User-Agent' does not seem to be injectable
 
 heuristic (basic) test shows that parameter 'Referer' might not be injectable
 
+parameter 'Referer' does not seem to be injectable
 
+heuristic (basic) test shows that parameter 'Host' might not be injectable
