@@ -13,6 +13,6 @@ using cvedetails.com, we see that postgresql 9.6.0 is vulnerable to multiple att
 ## sqlmap
 - sqlmap -u "157.230.77.141:8000" --level 5
 
-- sqlmap -u "157.230.77.141:8000/register" --level 5
-
 - sqlmap -u "157.230.77.141:8000/login" --level 5
+
+- sqlmap -u "157.230.77.141:8000/register" --level 5
