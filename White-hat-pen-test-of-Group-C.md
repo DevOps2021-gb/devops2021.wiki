@@ -25,9 +25,10 @@ parameter 'Referer' does not seem to be injectable
 
 parameter 'Host' does not seem to be injectable
 
-<run ended>
+\<run ended\>
 
 - sqlmap -u "157.230.77.141:8000/login" --level 5
+
 heuristic (basic) test shows that URI parameter '#1*' might not be injectable
 
 
