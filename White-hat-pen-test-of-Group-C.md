@@ -9,6 +9,8 @@ using cvedetails.com, we see that postgresql 9.6.0 is vulnerable to multiple att
 
 
 ## sqlmap
+nothing found
+
 - sqlmap -u "157.230.77.141:8000" --level 5
 
 parameter 'User-Agent' appears to be 'MySQL AND boolean-based blind' injectable (with --string="Lezlie Colo")
