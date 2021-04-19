@@ -9,7 +9,9 @@ Welcome to the devops2021 wiki!
    * [Static Analysis Tools](https://github.com/DevOps2021-gb/devops2021/wiki/Static-Analysis-Tools)
 
 [DevOps practices](https://github.com/DevOps2021-gb/devops2021/wiki/DevOps)  
+
 [Measurements](https://github.com/DevOps2021-gb/devops2021/wiki/Measurements)
+
 [White hat 'attack' on Group c](https://github.com/DevOps2021-gb/devops2021/wiki/White-hat-pen-test-of-Group-C)
 
 Issues encountered
