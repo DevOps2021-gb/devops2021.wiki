@@ -48,3 +48,13 @@ parameter 'Host' does not seem to be injectable
 - sqlmap -u "157.230.77.141:8000/register" --level 5
 
 heuristic (basic) test shows that URI parameter '#1*' might not be injectable
+
+URI parameter '#1*' does not seem to be injectable
+
+heuristic (basic) test shows that parameter 'User-Agent' might not be injectable
+
+parameter 'User-Agent' does not seem to be injectable
+
+heuristic (basic) test shows that parameter 'Referer' might not be injectable
+
+
