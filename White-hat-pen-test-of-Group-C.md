@@ -5,7 +5,15 @@ Found that the group is using:
 
 using cvedetails.com, we see that postgresql 9.6.0 is vulnerable to multiple attacks, including but not limited to: CVE-2016-2193, CVE-2016-0766 (rated 9.0), possible CVE-2016-5424 & possible CVE-2016-7084
 
-## metasploit
+## metasploit  
+wmap_sites -l  
+     Id  Vhost           Host            Port  SSL    Path  
+     --  -----           ----            ----  ---    ----  
+     0   157.230.77.141  157.230.77.141  8000  false  /  
+     1   157.230.77.141  157.230.77.141  8000  false  /login/  
+     2   157.230.77.141  157.230.77.141  8000  false  /register/  
+     3   157.230.77.141  157.230.77.141  8000  false  /timeline/  
+     4   157.230.77.141  157.230.77.141  8000  false  /public/  
 
 
 ## sqlmap
