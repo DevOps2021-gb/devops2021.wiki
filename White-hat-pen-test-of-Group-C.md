@@ -7,7 +7,7 @@ using cvedetails.com, we see that postgresql 9.6.0 is vulnerable to multiple att
 
 ## metasploit  
 wmap_sites -l  
-     Id__Vhost___________Host____________Port__SSL____Path  
+     Id__Vhost__________Host___________Port__SSL___Path  
      0___157.230.77.141__157.230.77.141__8000__false__/  
      1___157.230.77.141__157.230.77.141__8000__false__/login/  
      2___157.230.77.141__157.230.77.141__8000__false__/register/  
