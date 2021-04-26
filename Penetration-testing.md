@@ -100,3 +100,6 @@ Traces of the penetration testing were found in the logs.
 **LOG examples:**
 
 INFO: Endpoints : Message :: GET http://144.126.244.138:4567/%28CASE%20WHEN%202227%3D9888%20THEN%202227%20ELSE%20NULL%20END%29 body: {} headers: {}
+
+Group L reported an cross scripting message which worked  
+after failing to reproduce we saw in the log that no such message was ever loged  
